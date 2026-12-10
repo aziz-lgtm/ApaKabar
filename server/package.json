@@ -1,0 +1,13 @@
+{
+  "name": "chat-api",
+  "private": true,
+  "scripts": { "build": "tsc", "start": "node dist/index.js" },
+  "dependencies": {
+    "bcryptjs": "^3.0.2", "cors": "^2.8.5", "express": "^5.1.0", "express-rate-limit": "^8.0.1",
+    "jsonwebtoken": "^9.0.2", "pg": "^8.16.0", "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19", "@types/express": "^5.0.3", "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.0.0", "@types/pg": "^8.15.0", "typescript": "^5.9.0"
+  }
+}
